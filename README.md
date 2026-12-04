@@ -58,3 +58,7 @@ python3 main.py
 
 The application reads and writes its CSV data in the `data/` directory, so run
 it from the project directory.
+
+### Acknowledgements
+
+Special thanks to [@leonordvieira-glitch](https://github.com/leonordvieira-glitch) for creating the graphics.
